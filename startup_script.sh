@@ -41,13 +41,13 @@ bash /ss/init.sh
 
 # 4. 将 IPv4 和 IPv6 分别作为两个服务器 POST 到 vip.val.run
 # IPv4 服务器
-curl --url 'https://vip.val.run/api/servers' \
+curl --url 'https://vproxy.mali.eu.org/api/servers' \
   -H "X-API-Key: ${PWD}" \
   --data-raw "{\"name\":\"${VPS_COUNTRY}_4\",\"type\":\"ss\",\"server\":\"${VPS_IPV4}\",\"port\":${SSPORT},\"cipher\":\"2022-blake3-chacha20-poly1305\",\"password\":\"${SSKEY}\",\"udp\":true}"
 
 echo ""
 
 # IPv6 服务器
-curl --url 'https://vip.val.run/api/servers' \
+curl --url 'https://vproxy.mali.eu.org/api/servers' \
   -H "X-API-Key: ${PWD}" \
   --data-raw "{\"name\":\"${VPS_COUNTRY}_6\",\"type\":\"ss\",\"server\":\"${VPS_IPV6}\",\"port\":${SSPORT},\"cipher\":\"2022-blake3-chacha20-poly1305\",\"password\":\"${SSKEY}\",\"udp\":true}"
